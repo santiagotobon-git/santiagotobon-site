@@ -233,6 +233,7 @@ Policy notes and reports, columns and blog posts, press coverage of my research,
 
 ## Video {#video}
 
+- **TEDxUniversidad EAFIT**, [“¿Por qué un niño se imagina en un grupo criminal?”](https://www.youtube.com/watch?v=l_CKcGBUgZk), TEDx talk (2026)
 - **Templeton World Charity Foundation**, [“Reshaping Aspirations for Kids in Medellín: Steering Youth Away from Gang Recruitment”](https://www.youtube.com/watch?v=hqAZ_NFefeU), short documentary on the Medellín youth-recruitment project (2024)
 - **EAFIT+, Breves conversaciones**, [“Estructuras criminales y reclutamiento”](https://www.youtube.com/watch?v=O4YwLkmchGo) (2024)
 - **FGV and University of Chicago seminar on criminal governance**, [“30 años de gobernanza criminal en Medellín”](https://www.youtube.com/watch?v=DeudqIaOzss) (2022)

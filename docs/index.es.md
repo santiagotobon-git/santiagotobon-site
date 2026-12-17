@@ -14,9 +14,9 @@
 <div class="wrap latest">
 <h2 class="eyebrow" id="latest-h">Reciente</h2>
 <ul>
+<li><span class="when">dic. 2026</span><span class="what">Charla TEDx: <a href="https://www.youtube.com/watch?v=l_CKcGBUgZk">¿Por qué un niño se imagina en un grupo criminal?</a>, TEDxUniversidad EAFIT</span></li>
 <li><span class="when">nov. 2026</span><span class="what"><a href="research/publications/#journal-articles">Organized Crime and Violence</a>, aceptado en el <em>Annual Review of Economics</em></span></li>
 <li><span class="when">nov. 2026</span><span class="what"><a href="https://doi.org/10.1017/S0003055426101555">State-Building in the City</a>, publicado en el <em>American Political Science Review</em> 120(4)</span></li>
-<li><span class="when">oct. 2026</span><span class="what"><a href="https://peaceinourcities.org/resources/compendium-urban-violence-prevention/">Organized Crime as Urban Governance</a>, capítulo en un compendio de Peace in Our Cities</span></li>
 </ul>
 </div>
 </section>
